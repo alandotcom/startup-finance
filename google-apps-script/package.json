@@ -24,7 +24,7 @@
     "gas-webpack-plugin": "^2.6.0",
     "prettier": "^3.3.3",
     "typescript": "^5.5.4",
-    "webpack": "^5.94.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.1.4"
   },
   "private": true
